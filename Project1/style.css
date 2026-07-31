@@ -1,0 +1,427 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(15px);
+
+  transition: 0.4s;
+
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white !important;
+
+  margin-left: 20px;
+
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+
+  height: 100vh;
+
+  background: url("https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1600&q=80");
+
+  background-size: cover;
+
+  background-position: center;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: hidden;
+
+  animation: zoomHero 25s infinite alternate;
+}
+
+@keyframes zoomHero {
+  from {
+    background-size: 100%;
+  }
+
+  to {
+    background-size: 110%;
+  }
+}
+
+/* overlay */
+
+.overlay {
+  position: absolute;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* content */
+
+.hero-content {
+  position: relative;
+
+  z-index: 10;
+
+  text-align: center;
+
+  color: white;
+
+  max-width: 850px;
+
+  animation: fadeUp 1.5s;
+}
+
+.hero-content h1 {
+  font-size: 75px;
+
+  font-weight: 800;
+}
+
+.hero-content span {
+  color: #ffc107;
+}
+
+.hero-content p {
+  margin-top: 25px;
+
+  font-size: 20px;
+
+  line-height: 35px;
+}
+
+.btn-warning {
+  padding: 14px 40px;
+
+  border-radius: 40px;
+
+  font-weight: 600;
+
+  transition: 0.4s;
+}
+
+.btn-warning:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 15px 35px rgba(255, 193, 7, 0.45);
+}
+
+/* text animation */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* ================= SCROLL ================= */
+
+.scroll-down {
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  color: white;
+
+  font-size: 35px;
+
+  animation: bounce 1.8s infinite;
+
+  z-index: 10;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, 15px);
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 55px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+
+    line-height: 28px;
+  }
+
+  .nav-link {
+    margin-left: 0;
+  }
+}
+/* DESTINATION */
+
+.destination-card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+
+  transition: 0.4s;
+}
+
+.destination-card img {
+  width: 100%;
+
+  height: 320px;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.destination-content {
+  position: absolute;
+
+  bottom: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  padding: 25px;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+
+  color: white;
+}
+
+.destination-card:hover {
+  transform: translateY(-12px);
+}
+
+.destination-card:hover img {
+  transform: scale(1.15);
+}
+
+/* FEATURE */
+
+.feature-box {
+  padding: 40px 20px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  transition: 0.4s;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  height: 100%;
+}
+
+.feature-box:hover {
+  background: #0d6efd;
+
+  color: white;
+
+  transform: translateY(-12px);
+}
+
+.feature-box i {
+  font-size: 50px;
+
+  color: #ffc107;
+
+  margin-bottom: 20px;
+}
+
+.feature-box:hover i {
+  color: white;
+}
+/* COUNTER */
+.counter-section {
+    position: relative;
+    padding: 100px 0;
+    background-image: url("https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.counter-box {
+  padding: 30px;
+}
+
+.counter {
+  font-size: 60px;
+
+  font-weight: 700;
+
+  color: #ffc107;
+}
+
+/* TIMELINE */
+
+.timeline {
+  position: relative;
+
+  margin: 50px auto;
+
+  max-width: 700px;
+}
+
+.timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  width: 4px;
+
+  background: #0d6efd;
+
+  top: 0;
+
+  bottom: 0;
+
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  background: white;
+
+  padding: 20px;
+
+  width: 45%;
+
+  margin: 30px 0;
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  margin-right: auto;
+}
+
+.timeline-item:nth-child(even) {
+  margin-left: auto;
+}
+ /* Food */
+
+.food-card {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  font-size: 60px;
+
+  text-align: center;
+
+  transition: 0.4s;
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.food-card:hover {
+  transform: translateY(-12px);
+
+  background: #ffc107;
+}
+
+#topBtn {
+  position: fixed;
+
+  right: 30px;
+
+  bottom: 30px;
+
+  width: 55px;
+
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #ffc107;
+
+  font-size: 22px;
+
+  display: none;
+
+  z-index: 999;
+
+  transition: 0.3s;
+}
+
+#topBtn:hover {
+  transform: translateY(-5px);
+}
