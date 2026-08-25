@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PiyushNipane_Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Personal Portfolio of Piyush Nipane, a passionate Frontend Developer and computer engineering student. View projects, skills, and contact details." />
+    <meta name="keywords" content="Piyush Nipane, Frontend Developer, Web Developer Portfolio, HTML, CSS, JavaScript, React, Bootstrap" />
+    <meta name="author" content="Piyush Nipane" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lottie Files Widget -->
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js" type="module" defer></script>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-md-5">
+            <a class="logo navbar-brand" href="#home">&lt;/&gt;PiyushNipane.Dev</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white fs-4"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="Navmenu navbar-nav gap-lg-4 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <main>
+        <section id="home" class="hero" aria-label="Home">
+            <div class="container-xl px-md-4">
+                <div class="row align-items-center justify-content-between g-5">
+                    
+                    <!-- Left Profile Card -->
+                    <div class="col-lg-4 col-md-5 col-12 d-flex justify-content-center scroll-animate">
+                        <div class="profile-card">
+                            <div class="avatar">
+                                <img src="./assets/Piyush-img.jpg" alt="Piyush Nipane">
+                            </div>
+                            <h2>Piyush Nipane</h2>
+                            <p class="muted text-center">Frontend Developer</p>
+                            <a class="email1" href="mailto:piyushnipane74@gmail.com">piyushnipane74@gmail.com</a>
+                            <p class="muted text-center mt-2">Nagpur</p>
+                            <button class="btn-cv-container"> 
+                                <a class="btn-download" href="./assets/PIYUSH NIPANE.docx" download="PIYUSH NIPANE.docx">
+                                    Download CV <i class="fa-solid fa-download ms-1"></i>
+                                </a>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Center Introduction -->
+                    <div class="col-lg-5 col-md-7 col-12 scroll-animate">
+                        <div class="hero-center text-start">
+                            <h2 class="hero-title">Developer</h2>
+                            <h1>Hey<br>I'm <span>Piyush</span>,<br>Frontend Developer</h1>
+                            <p class="lead">
+                                I’m a passionate student who loves building modern and creative web experiences.
+                                If you're looking for someone who learns quickly and ships clean work let's connect.
+                            </p>
+
+                            <a class="talk-btn mt-3 d-inline-block" href="https://wa.me/917559280605" target="_blank" rel="noopener">Let's Talk →</a>
+
+                            <div class="social-icons" aria-label="social links">
+                                <a href="https://www.linkedin.com/in/piyush-nipane-26b401332" target="_blank" rel="noopener" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                                <a href="https://github.com/Nipanepiyush" target="_blank" rel="noopener" aria-label="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://www.instagram.com/_piyush_nipane" target="_blank" rel="noopener" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Stats Panel -->
+                    <div class="col-lg-3 col-12 d-flex justify-content-center scroll-animate">
+                        <aside class="stats">
+                            <div class="stat">
+                                <span>4</span>
+                                <p>Programming Languages</p>
+                            </div>
+                            <div class="stat">
+                                <span>6+</span>
+                                <p>Development Tools</p>
+                            </div>
+                            <div class="stat">
+                                <span>5</span>
+                                <p>Project Experience</p>
+                            </div>
+                        </aside>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section scroll-animate" aria-label="About">
+            <div class="container-xl px-md-4">
+                <h2 class="section-title">About Me</h2>
+                <div class="row align-items-center justify-content-between g-5">
+                    
+                    <!-- Left text -->
+                    <div class="col-lg-6 col-12">
+                        <div class="about-text">
+                            <p>
+                                Hi, I'm Piyush, a passionate 2nd year Computer Engineering student and web developer focused on creating responsive, user-friendly applications. I have a solid foundation in HTML, CSS, and JavaScript, and I'm continuously learning new technologies like React.js, Node.js, and Augmented Reality.
+                            </p>
+                            <p class="mt-4">
+                                I believe in writing clean, efficient code and crafting interfaces that users genuinely enjoy. When I'm not coding, I love exploring modern design trends and contributing to open-source projects.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right visual player -->
+                    <div class="col-lg-6 col-12 d-flex justify-content-center position-relative">
+                        <div class="about-image-box">
+                            <div class="glow-bg" aria-hidden="true"></div>
+                            <dotlottie-wc src="https://lottie.host/25f4e746-8758-47b5-9fc5-b793069f9d38/2tZLmXt7bi.lottie" class="lottie" autoplay loop></dotlottie-wc>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills-container scroll-animate" aria-label="Skills">
+            <div class="container-xl px-md-4">
+                <h2 class="skills-title">My Skills</h2>
+                <div class="triangle-grid">
+                    
+                    <!-- Row 1: HTML5, CSS3, JavaScript, GitHub -->
+                    <div class="skills-row r1">
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 Logo">
+                            <p>HTML5</p>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 Logo">
+                            <p>CSS3</p>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo">
+                            <p>JavaScript</p>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Logo" class="github-icon">
+                            <p>GitHub</p>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: React, Node.js, Figma -->
+                    <div class="skills-row r2">
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Logo">
+                            <p>React</p>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js Logo">
+                            <p>Node.js</p>
+                        </div>
+                        <div class="skill-card cart1">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma Logo">
+                            <p>Figma</p>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Canva, VS Code -->
+                    <div class="skills-row r3">
+                        <div class="skill-card cart2">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva Logo">
+                            <p>Canva</p>
+                        </div>
+                        <div class="skill-card cart3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code Logo">
+                            <p>VS Code</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects scroll-animate" aria-label="Projects">
+            <div class="container-xl px-md-4">
+                <h2 class="section-title">Projects</h2>
+
+                <div class="projects-grid">
+                    
+                    <!-- Messinfohub -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./assets/Messinfohub-logo.png" alt="Messinfohub Screenshot">
+                        </div>
+                        <div class="project-info">
+                            <h3>Messinfohub</h3>
+                            <p>A platform that connects students and professionals with nearby mess services, offering quick access to menus, prices, timings, and contact details.</p>
+                            <a class="project-link" href="https://github.com/Nipanepiyush" target="_blank" rel="noopener">View Project →</a>
+                        </div>
+                    </article>
+
+                    <!-- Amazon Clone -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./assets/ecommerce-preview.jpg" alt="Amazon Clone Screenshot">
+                        </div>
+                        <div class="project-info">
+                            <h3>Amazon Clone</h3>
+                            <p>I built an Amazon clone to practice responsive design, which helped me learn and improve my web development skills quickly.</p>
+                            <a class="project-link" href="https://github.com/Nipanepiyush" target="_blank" rel="noopener">View Project →</a>
+                        </div>
+                    </article>
+
+                    <!-- Sn!ppet -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./assets/snippet-preview.jpg" alt="Sn!ppet Screenshot">
+                        </div>
+                        <div class="project-info">
+                            <h3>Sn!ppet</h3>
+                            <p>I'm building sn!ppet, a platform to store and manage small code snippets, along with many upcoming features. It's still in development mode.</p>
+                            <a class="project-link" href="https://github.com/Nipanepiyush" target="_blank" rel="noopener">View Project →</a>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section scroll-animate" aria-label="Contact">
+            <div class="container-xl px-md-4">
+                <div class="contact-container row g-5">
+                    
+                    <!-- Left Contact Info -->
+                    <div class="col-lg-7 col-12 left-content text-start">
+                        <h1 class="big-title">GET IN<br>
+                            <span class="touch">TOUCH</span>
+                        </h1>
+                        <a class="email mt-4 d-inline-block" href="mailto:piyushnipane74@gmail.com">piyushnipane74@gmail.com</a>
+                    </div>
+
+                    <!-- Right Contact Info -->
+                    <div class="col-lg-5 col-12 right-content text-start">
+                        <p class="desc">
+                            I'm a student developer focused on building practical projects. If you’re interested
+                            in collaboration, mentorship, or feedback reach out!
+                        </p>
+
+                        <div class="faq mt-4">
+                            <h4>FAQ</h4>
+                            <a href="https://telegram.org/dl" target="_blank" rel="noopener">You can ask your questions here.</a>
+                        </div>
+
+                        <div class="social mt-4">
+                            <h4>Social Links</h4>
+                            <div class="d-flex align-items-center gap-4">
+                                <a href="https://www.linkedin.com/in/piyush-nipane-26b401332" target="_blank" rel="noopener" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                                <a href="https://github.com/Nipanepiyush" target="_blank" rel="noopener" aria-label="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://www.instagram.com/_piyush_nipane" target="_blank" rel="noopener" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>© 2026 Piyush Nipane. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Scroll animation JS -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
