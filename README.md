@@ -14,6 +14,9 @@ The projects demonstrate my understanding of frontend development, responsive we
 | 02 | Personal Developer Portfolio | HTML5, CSS3, JavaScript, Bootstrap, Lottie | `Practical2` |
 | 04 | Simple Login Form | ReactJS, JavaScript, CSS, Vite | `Practical4/login-form` |
 | 05 | Weather Forecast Mobile App | React Native, Expo, Open-Meteo API | `Practical5` |
+| 06 | Calculator Mobile App | React Native, Expo SDK 58 | `Practical6` |
+| 07 | JWT Login System | ReactJS, Vite, Firebase Auth, JWT | `Practical7` |
+| 08 | User Management System | ReactJS, Vite, CSS3 | `Practical8` |
 
 ---
 
@@ -217,15 +220,163 @@ Use Expo Go to run the application on your mobile device.
 
 ---
 
+## 🧮 Practical 6: Calculator Mobile App
+
+**Aim:** To create a simple Calculator application using React Native and Expo Go (SDK 58).
+
+### Technologies Used
+- React Native 0.88.2
+- React 19.3.0
+- Expo SDK 58
+- JavaScript
+- Expo Linear Gradient
+- Expo Vector Icons
+- React Native Safe Area Context
+
+### Key Features
+- Dark teal-to-black gradient display panel with right-aligned expression and comma-formatted result.
+- Circular 5×4 keypad with `AC`, `+/-`, `%`, `+`, `−`, `×`, `÷`, `.`, `0–9`, and `=`.
+- Extra scientific tools toggle (`x²`, `√x`, and backspace `⌫`).
+- Slide-up Calculation History modal to view, reuse, or clear previous calculations.
+- Safe division-by-zero handling (`Error`) and floating-point precision cleanup.
+
+### Project Structure
+```text
+Practical6/
+├── App.js
+├── app.json
+├── index.js
+├── package.json
+└── src/
+    ├── components/
+    │   ├── CalcButton.jsx
+    │   └── HistoryModal.jsx
+    └── utils/
+        └── calculatorEngine.js
+```
+
+### How to Run
+
+```bash
+cd Practical6
+npm install
+npx expo start
+```
+
+Scan the QR code in Expo Go (SDK 58) to run on Android or iOS.
+
+---
+
+## 🔑 Practical 7: Login System with JWT & Firebase Authentication
+
+**Aim:** To develop a Login System with JWT authentication using React, Vite, and Firebase Authentication.
+
+### Technologies Used
+- React 19
+- JavaScript
+- Vite
+- Firebase Authentication (`firebase`)
+- CSS3
+- Base64URL JWT Decoder
+
+### Key Features
+- Sign In and Create Account forms with password visibility toggle and validation.
+- Firebase Email/Password authentication (`signInWithEmailAndPassword`, `createUserWithEmailAndPassword`) and Google Sign-In (`signInWithPopup`).
+- Automatic Firebase ID Token (JWT) retrieval via `getIdToken()` and manual refresh via `getIdToken(true)`.
+- Protected Dashboard with color-coded raw JWT display (`Header.Payload.Signature`), decoded JSON claims, token expiry status, and a Protected API Authorization simulator (`Authorization: Bearer <jwt>`).
+- Optional Local JWT Demo mode when `.env` credentials are not yet configured.
+
+### Project Structure
+```text
+Practical7/
+├── .env.example
+├── index.html
+├── package.json
+└── src/
+    ├── App.jsx
+    ├── App.css
+    ├── index.css
+    ├── main.jsx
+    ├── components/
+    │   ├── AuthForm.jsx
+    │   └── Dashboard.jsx
+    ├── firebase/
+    │   └── config.js
+    └── utils/
+        └── jwt.js
+```
+
+### How to Run
+
+```bash
+cd Practical7
+npm install
+# Copy .env.example to .env and add your Firebase Web App credentials
+npm run dev
+```
+
+---
+
+## 👥 Practical 8: Admin Panel — User Management System
+
+**Aim:** To build a User Management System using ReactJS.
+
+### Technologies Used
+- React 19
+- JavaScript
+- Vite
+- CSS3 (Container Queries, Grid, Native `<dialog>`)
+- `localStorage` Persistence
+
+### Key Features
+- Admin Panel layout with dark sidebar navigation, notification popover, and profile header.
+- 4 live KPI summary cards (`Total Users`, `Active Users`, `Inactive Users`, `Administrators`).
+- Real-time search by name, email, or department, plus Role (`Super Admin`, `Editor`, `Moderator`, `User`) and Status (`Active`, `Inactive`) filters.
+- Sortable users table with row selection checkboxes, bulk actions (`Activate`, `Deactivate`, `Delete Selected`), pagination, and responsive mobile stacked cards.
+- Add/Edit user modal and Delete confirmation modal using native HTML `<dialog>` elements.
+- Custom vector crown SVG favicon matching the sidebar brand icon.
+
+### Project Structure
+```text
+Practical8/
+├── index.html
+├── package.json
+├── public/
+│   └── favicon.svg
+└── src/
+    ├── App.jsx
+    ├── App.css
+    ├── index.css
+    ├── main.jsx
+    ├── data/
+    │   └── initialUsers.js
+    └── components/
+        ├── ConfirmDeleteModal.jsx
+        ├── Sidebar.jsx
+        ├── UserFormModal.jsx
+        └── UserTable.jsx
+```
+
+### How to Run
+
+```bash
+cd Practical8
+npm install
+npm run dev
+```
+
+---
+
 ## 🛠️ Skills Demonstrated
 
 Through these practicals, I have worked with:
 
-- **Frontend Development:** HTML5, CSS3, Bootstrap.
+- **Frontend Development:** HTML5, CSS3, Bootstrap, Vite.
 - **Programming:** JavaScript and ReactJS.
-- **Mobile App Development:** React Native and Expo.
-- **API Integration:** REST APIs and JSON data handling.
-- **UI/UX Development:** Responsive layouts, animations and modern interfaces.
+- **Mobile App Development:** React Native and Expo (SDK 58).
+- **Authentication & Security:** Firebase Authentication and JWT token inspection.
+- **API Integration & State:** REST APIs, JSON data handling, CRUD dashboards, and `localStorage`.
+- **UI/UX Development:** Responsive layouts, animations, native `<dialog>` modals, and modern interfaces.
 - **Development Tools:** VS Code, Git and GitHub.
 
 ---
