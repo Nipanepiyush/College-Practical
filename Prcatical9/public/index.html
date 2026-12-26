@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MongoDB Web App — Practical 9</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Aim 9 &middot; Express + Mongoose + MongoDB</p>
+        <h1>Student Records (MongoDB)</h1>
+        <p class="subtitle">
+          Full-stack web app connected to a MongoDB database for storing and managing records.
+        </p>
+      </div>
+
+      <div class="db-status-box">
+        <div id="db-pill" class="db-pill is-checking" role="status" aria-live="polite">
+          <span class="db-dot" aria-hidden="true"></span>
+          <span id="db-status-text">Checking MongoDB...</span>
+        </div>
+        <button type="button" id="reconnect-btn" class="btn-outline" hidden>
+          Retry Connection
+        </button>
+      </div>
+    </header>
+
+    <div id="db-help-banner" class="help-banner" hidden>
+      <strong>MongoDB is currently disconnected.</strong>
+      Copy <code>.env.example</code> to <code>.env</code> and set
+      <code>MONGODB_URI</code> (Local MongoDB or MongoDB Atlas), then click
+      <strong>Retry Connection</strong>.
+    </div>
+
+    <div id="feedback-banner" class="feedback-banner" role="status" aria-live="polite" hidden></div>
+
+    <main class="layout-grid">
+      <!-- Add / Edit Student Form -->
+      <section class="card" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="card-title">Add Student Record</h2>
+
+        <form id="student-form" class="student-form">
+          <div class="form-group">
+            <label for="student-name">Full Name <span aria-hidden="true">*</span></label>
+            <input
+              id="student-name"
+              name="name"
+              type="text"
+              placeholder="e.g., Piyush Nipane"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="student-roll">Roll Number <span aria-hidden="true">*</span></label>
+            <input
+              id="student-roll"
+              name="rollNo"
+              type="text"
+              placeholder="e.g., CE204"
+              autocorrect="off"
+              autocapitalize="characters"
+              spellcheck="false"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="student-email">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              id="student-email"
+              name="email"
+              type="email"
+              placeholder="piyush@college.edu"
+              autocomplete="email"
+              spellcheck="false"
+              required
+            />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="student-dept">Department <span aria-hidden="true">*</span></label>
+              <select id="student-dept" name="department" required>
+                <option value="Computer Engineering">Computer Engineering</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="AI & Data Science">AI &amp; Data Science</option>
+                <option value="Electronics & Telecom">Electronics &amp; Telecom</option>
+                <option value="Mechanical Engineering">Mechanical Engineering</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="student-year">Year</label>
+              <select id="student-year" name="year">
+                <option value="FE">FE</option>
+                <option value="SE" selected>SE</option>
+                <option value="TE">TE</option>
+                <option value="BE">BE</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn-primary">
+              Save to MongoDB
+            </button>
+            <button type="button" id="cancel-edit-btn" class="btn-outline" hidden>
+              Cancel Edit
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- MongoDB Records Table -->
+      <section class="card" aria-labelledby="records-heading">
+        <div class="records-header">
+          <div>
+            <h2 id="records-heading" class="card-title">Stored Documents</h2>
+            <p id="record-count" class="records-sub">0 documents in collection</p>
+          </div>
+
+          <search>
+            <form id="search-form" class="search-form">
+              <label for="search-input" class="visually-hidden">Search student records</label>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search name, roll no, dept..."
+                spellcheck="false"
+              />
+            </form>
+          </search>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="records-heading" class="table-wrapper">
+          <table class="records-table">
+            <thead>
+              <tr>
+                <th scope="col">Roll No</th>
+                <th scope="col">Student</th>
+                <th scope="col">Department</th>
+                <th scope="col">Year</th>
+                <th scope="col" class="actions-col">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="students-tbody"></tbody>
+          </table>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p>No student documents found in MongoDB.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
