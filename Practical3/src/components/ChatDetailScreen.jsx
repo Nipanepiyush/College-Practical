@@ -23,7 +23,6 @@ export default function ChatDetailScreen({
   onDeleteMessage,
   onToggleFavorite,
   onClearMessages,
-  onStartCall,
 }) {
   const [draft, setDraft] = useState('');
   const [showExtras, setShowExtras] = useState(false);
@@ -91,14 +90,6 @@ export default function ChatDetailScreen({
         </View>
 
         <View style={styles.headerRight}>
-          <TouchableOpacity
-            style={styles.headerIconBtn}
-            onPress={() => onStartCall(chat)}
-            accessibilityLabel="Call contact"
-          >
-            <Ionicons name="call-outline" size={21} color="#111827" />
-          </TouchableOpacity>
-
           <TouchableOpacity
             style={styles.headerIconBtn}
             onPress={() => setShowMenu((prev) => !prev)}

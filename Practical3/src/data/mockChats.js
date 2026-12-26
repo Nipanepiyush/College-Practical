@@ -1,8 +1,8 @@
 export const INITIAL_CHATS = [
   {
     id: 'chat-1',
-    name: 'Alex Thompson',
-    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80',
+    name: 'Aishwarya Dhole',
+    avatar: null,
     color: '#149E48',
     online: true,
     lastSeen: 'Online',
@@ -18,7 +18,7 @@ export const INITIAL_CHATS = [
       },
       {
         id: 'm2',
-        text: "Hi Alex! I'm good, thanks! How about you?",
+        text: "Hi Aishwarya! I'm good, thanks! How about you?",
         time: '2:16 PM',
         isMe: true,
       },
@@ -50,8 +50,8 @@ export const INITIAL_CHATS = [
   },
   {
     id: 'chat-2',
-    name: 'Jordan Lee',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
+    name: 'Piyush Nipane',
+    avatar: null,
     color: '#0EA5E9',
     online: true,
     lastSeen: 'Online',
@@ -80,8 +80,8 @@ export const INITIAL_CHATS = [
   },
   {
     id: 'chat-3',
-    name: 'Samantha Green',
-    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    name: 'Sahil Ramteke',
+    avatar: null,
     color: '#8B5CF6',
     online: false,
     lastSeen: 'Last seen 1h ago',
@@ -104,8 +104,8 @@ export const INITIAL_CHATS = [
   },
   {
     id: 'chat-4',
-    name: 'Michael Brown',
-    avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80',
+    name: 'Shubham Munde',
+    avatar: null,
     color: '#F59E0B',
     online: true,
     lastSeen: 'Online',
@@ -126,35 +126,29 @@ export const INITIAL_CHATS = [
       'Bring your laptop with Expo Go ready!',
     ],
   },
-];
-
-export const INITIAL_CALLS = [
   {
-    id: 'call-1',
-    name: 'Alex Thompson',
-    avatar: INITIAL_CHATS[0].avatar,
-    color: '#149E48',
-    type: 'incoming',
-    time: 'Today, 11:20 AM',
-    missed: false,
-  },
-  {
-    id: 'call-2',
-    name: 'Jordan Lee',
-    avatar: INITIAL_CHATS[1].avatar,
-    color: '#0EA5E9',
-    type: 'outgoing',
-    time: 'Yesterday, 6:45 PM',
-    missed: false,
-  },
-  {
-    id: 'call-3',
-    name: 'Samantha Green',
-    avatar: INITIAL_CHATS[2].avatar,
-    color: '#8B5CF6',
-    type: 'incoming',
-    time: 'Yesterday, 2:10 PM',
-    missed: true,
+    id: 'chat-5',
+    name: 'Tushar Kherde',
+    avatar: null,
+    color: '#EC4899',
+    online: true,
+    lastSeen: 'Online',
+    lastTime: '3:40 PM',
+    unreadCount: 0,
+    isFavorite: false,
+    messages: [
+      {
+        id: 'm501',
+        text: 'Hey! Have you tested the chat app on Expo Go SDK 58?',
+        time: '3:40 PM',
+        isMe: false,
+      },
+    ],
+    autoReplies: [
+      'Awesome, it runs smoothly!',
+      'See you in the lab session!',
+      'Let me know once you push the update.',
+    ],
   },
 ];
 
