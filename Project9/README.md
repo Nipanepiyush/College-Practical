@@ -10,7 +10,7 @@
 
 ## Project Structure
 ```text
-Prcatical9/
+Project9/
 ├── .env.example
 ├── .gitignore
 ├── package.json
@@ -29,7 +29,7 @@ Prcatical9/
 
 1. **Install dependencies:**
    ```bash
-   cd Prcatical9
+   cd Project9
    npm install
    ```
 
