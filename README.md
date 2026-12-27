@@ -11,12 +11,14 @@ The projects demonstrate my understanding of frontend development, responsive we
 | Practical | Project Title | Technologies Used | Folder |
 |:---:|---|---|---|
 | 01 | Explore Incredible India Webpage | HTML5, CSS3, Bootstrap 5, AOS | `Project1` |
-| 02 | Personal Developer Portfolio | HTML5, CSS3, JavaScript, Bootstrap, Lottie | `Practical2` |
-| 04 | Simple Login Form | ReactJS, JavaScript, CSS, Vite | `Practical4/login-form` |
-| 05 | Weather Forecast Mobile App | React Native, Expo, Open-Meteo API | `Practical5` |
-| 06 | Calculator Mobile App | React Native, Expo SDK 58 | `Practical6` |
-| 07 | JWT Login System | ReactJS, Vite, Firebase Auth, JWT | `Practical7` |
-| 08 | User Management System | ReactJS, Vite, CSS3 | `Practical8` |
+| 02 | Personal Developer Portfolio | HTML5, CSS3, JavaScript, Bootstrap, Lottie | `Project2` |
+| 03 | Mobile Chat Module | React Native, Expo SDK 58 | `Project3` |
+| 04 | Simple Login Form | ReactJS, JavaScript, CSS, Vite | `Project4/login-form` |
+| 05 | Weather Forecast Mobile App | React Native, Expo, Open-Meteo API | `Project5` |
+| 06 | Calculator Mobile App | React Native, Expo SDK 58 | `Project6` |
+| 07 | JWT Login System | ReactJS, Vite, Firebase Auth, JWT | `Project7` |
+| 08 | User Management System | ReactJS, Vite, CSS3 | `Project8` |
+| 09 | MongoDB Web Application | Node.js, Express, Mongoose, MongoDB | `Project9` |
 
 ---
 
@@ -97,7 +99,7 @@ Project1/
 
 ### Project Structure
 ```text
-Practical2/
+Project2/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -108,9 +110,54 @@ Practical2/
 ```
 
 ### How to Run
-1. Navigate to the `Practical2` folder.
+1. Navigate to the `Project2` folder.
 2. Open `index.html` in your browser.
 3. Alternatively, use VS Code Live Server.
+
+---
+
+## 💬 Practical 3: Mobile Chat Module
+
+**Aim:** To build a Chat module using React Native and Expo Go (SDK 58).
+
+### Technologies Used
+- React Native 0.88.2
+- React 19.3.0
+- Expo SDK 58
+- JavaScript
+- Expo Vector Icons
+- React Native Safe Area Context
+
+### Key Features
+- Clean white & green mobile chat interface.
+- Chats list with live search bar and filter chips (`All`, `Unread`, `Favorites`).
+- Individual chat screen with incoming/outgoing message bubbles, timestamps, and simulated typing + auto-replies.
+- Quick emoji & file tray, long-press message deletion, and New Chat modal.
+
+### Project Structure
+```text
+Project3/
+├── App.js
+├── app.json
+├── index.js
+├── package.json
+└── src/
+    ├── data/
+    │   └── mockChats.js
+    └── components/
+        ├── Avatar.jsx
+        ├── ChatDetailScreen.jsx
+        ├── ChatsListScreen.jsx
+        └── NewChatModal.jsx
+```
+
+### How to Run
+
+```bash
+cd Project3
+npm install
+npx expo start
+```
 
 ---
 
@@ -137,7 +184,7 @@ Practical2/
 
 ### Project Structure
 ```text
-Practical4/
+Project4/
 └── login-form/
     ├── src/
     │   ├── App.jsx
@@ -151,7 +198,7 @@ Practical4/
 ### How to Run
 
 ```bash
-cd Practical4/login-form
+cd Project4/login-form
 npm install
 npm run dev
 ```
@@ -195,7 +242,7 @@ Open the local development URL displayed in your terminal.
 
 ### Project Structure
 ```text
-Practical5/
+Project5/
 ├── App.js
 ├── app.json
 ├── index.js
@@ -211,7 +258,7 @@ Practical5/
 ### How to Run
 
 ```bash
-cd Practical5
+cd Project5
 npm install
 npx expo start
 ```
@@ -242,7 +289,7 @@ Use Expo Go to run the application on your mobile device.
 
 ### Project Structure
 ```text
-Practical6/
+Project6/
 ├── App.js
 ├── app.json
 ├── index.js
@@ -258,7 +305,7 @@ Practical6/
 ### How to Run
 
 ```bash
-cd Practical6
+cd Project6
 npm install
 npx expo start
 ```
@@ -288,7 +335,7 @@ Scan the QR code in Expo Go (SDK 58) to run on Android or iOS.
 
 ### Project Structure
 ```text
-Practical7/
+Project7/
 ├── .env.example
 ├── index.html
 ├── package.json
@@ -309,7 +356,7 @@ Practical7/
 ### How to Run
 
 ```bash
-cd Practical7
+cd Project7
 npm install
 # Copy .env.example to .env and add your Firebase Web App credentials
 npm run dev
@@ -338,7 +385,7 @@ npm run dev
 
 ### Project Structure
 ```text
-Practical8/
+Project8/
 ├── index.html
 ├── package.json
 ├── public/
@@ -360,9 +407,52 @@ Practical8/
 ### How to Run
 
 ```bash
-cd Practical8
+cd Project8
 npm install
 npm run dev
+```
+
+---
+
+## 🗄️ Practical 9: MongoDB Web Application
+
+**Aim:** To connect a MongoDB database to a web application using Node.js, Express, and Mongoose.
+
+### Technologies Used
+- Node.js & Express
+- MongoDB & Mongoose
+- `dotenv`
+- HTML5, CSS3, Vanilla JavaScript (`fetch` API)
+
+### Key Features
+- Live MongoDB connection health badge with retry support (`/api/health`).
+- Full REST CRUD operations (`GET`, `POST`, `PUT`, `DELETE` on `/api/students`).
+- Mongoose schema validation and duplicate Roll No / Email checks.
+- Responsive student records table with live search.
+
+### Project Structure
+```text
+Project9/
+├── .gitignore
+├── package.json
+├── server.js
+├── models/
+│   └── Student.js
+├── routes/
+│   └── studentRoutes.js
+└── public/
+    ├── index.html
+    ├── style.css
+    └── app.js
+```
+
+### How to Run
+
+```bash
+cd Project9
+npm install
+# Create .env with MONGODB_URI
+npm start
 ```
 
 ---
